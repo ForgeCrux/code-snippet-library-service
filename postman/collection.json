@@ -1,0 +1,104 @@
+{
+  "info" : {
+    "name" : "Code Snippet Library Service",
+    "schema" : "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_postman_id" : "b2b63cd9-0bd3-4b26-a9bf-05bd82171884"
+  },
+  "item" : [ {
+    "name" : "initialize",
+    "request" : {
+      "method" : "POST",
+      "url" : {
+        "raw" : "http://localhost:3500/mcp"
+      },
+      "header" : [ {
+        "value" : "application/json",
+        "key" : "Content-Type"
+      } ],
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"initialize\",\"params\":{}}"
+      }
+    }
+  }, {
+    "name" : "tools/call · searchSnippets",
+    "request" : {
+      "method" : "POST",
+      "url" : {
+        "raw" : "http://localhost:3500/mcp"
+      },
+      "header" : [ {
+        "value" : "application/json",
+        "key" : "Content-Type"
+      } ],
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"searchSnippets\",\"arguments\":{}}}"
+      }
+    }
+  }, {
+    "name" : "tools/call · createSnippet",
+    "request" : {
+      "method" : "POST",
+      "url" : {
+        "raw" : "http://localhost:3500/mcp"
+      },
+      "header" : [ {
+        "value" : "application/json",
+        "key" : "Content-Type"
+      } ],
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{\"jsonrpc\":\"2.0\",\"id\":3,\"method\":\"tools/call\",\"params\":{\"name\":\"createSnippet\",\"arguments\":{}}}"
+      }
+    }
+  }, {
+    "name" : "tools/call · getSnippetById",
+    "request" : {
+      "method" : "POST",
+      "url" : {
+        "raw" : "http://localhost:3500/mcp"
+      },
+      "header" : [ {
+        "value" : "application/json",
+        "key" : "Content-Type"
+      } ],
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{\"jsonrpc\":\"2.0\",\"id\":4,\"method\":\"tools/call\",\"params\":{\"name\":\"getSnippetById\",\"arguments\":{}}}"
+      }
+    }
+  }, {
+    "name" : "tools/call · updateSnippet",
+    "request" : {
+      "method" : "POST",
+      "url" : {
+        "raw" : "http://localhost:3500/mcp"
+      },
+      "header" : [ {
+        "value" : "application/json",
+        "key" : "Content-Type"
+      } ],
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{\"jsonrpc\":\"2.0\",\"id\":5,\"method\":\"tools/call\",\"params\":{\"name\":\"updateSnippet\",\"arguments\":{}}}"
+      }
+    }
+  }, {
+    "name" : "tools/call · deleteSnippet",
+    "request" : {
+      "method" : "POST",
+      "url" : {
+        "raw" : "http://localhost:3500/mcp"
+      },
+      "header" : [ {
+        "value" : "application/json",
+        "key" : "Content-Type"
+      } ],
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{\"jsonrpc\":\"2.0\",\"id\":6,\"method\":\"tools/call\",\"params\":{\"name\":\"deleteSnippet\",\"arguments\":{}}}"
+      }
+    }
+  } ]
+}

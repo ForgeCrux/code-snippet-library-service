@@ -1,0 +1,114 @@
+{
+  "slug" : "code-snippet-library-service",
+  "name" : "Code Snippet Library Service",
+  "description" : "",
+  "category" : "Developer Tools",
+  "transport" : "STREAMABLE_HTTP",
+  "serverUrl" : "http://localhost:3500/mcp",
+  "requiresAuth" : true,
+  "tools" : [ {
+    "name" : "searchSnippets",
+    "description" : "Full‑text search by title, description, or code content.\nSupports filtering by programming language and tags.\nUsed by MCP tool `search_snippets`.\n",
+    "inputSchema" : {
+      "type" : "object",
+      "properties" : {
+        "q" : {
+          "type" : "string",
+          "description" : "Keyword to search in title, description, or code.",
+          "in" : "query"
+        },
+        "language" : {
+          "type" : "string",
+          "enum" : [ "python", "javascript", "typescript", "java", "go", "rust", "cpp", "csharp", "ruby", "php" ],
+          "description" : "Filter by programming language.",
+          "in" : "query"
+        },
+        "tags" : {
+          "type" : "string",
+          "description" : "Comma‑separated list of tags (e.g., \"algorithms,graph\").",
+          "in" : "query"
+        },
+        "limit" : {
+          "type" : "integer",
+          "minimum" : 1,
+          "maximum" : 100,
+          "default" : 20,
+          "description" : "",
+          "in" : "query"
+        },
+        "offset" : {
+          "type" : "integer",
+          "minimum" : 0,
+          "default" : 0,
+          "description" : "Pagination offset.",
+          "in" : "query"
+        }
+      },
+      "required" : [ ]
+    }
+  }, {
+    "name" : "createSnippet",
+    "description" : "Stores a new code snippet. Generates a unique ID server‑side.\nUsed by MCP tool `create_snippet`.\n",
+    "inputSchema" : {
+      "type" : "object",
+      "properties" : {
+        "body" : {
+          "$ref" : "#/components/schemas/CreateSnippetRequest",
+          "description" : "Request body",
+          "mediaType" : "application/json"
+        }
+      },
+      "required" : [ "body" ]
+    }
+  }, {
+    "name" : "getSnippetById",
+    "description" : "Retrieves the full snippet including source code and metadata.\nMaps to MCP Resource `snippet://{snippetId}`.\n",
+    "inputSchema" : {
+      "type" : "object",
+      "properties" : {
+        "snippetId" : {
+          "type" : "string",
+          "format" : "uuid",
+          "description" : "Unique snippet identifier.",
+          "in" : "path"
+        }
+      },
+      "required" : [ "snippetId" ]
+    }
+  }, {
+    "name" : "updateSnippet",
+    "description" : "Replaces all mutable fields of a snippet.\nUsed by MCP tool `update_snippet`.\n",
+    "inputSchema" : {
+      "type" : "object",
+      "properties" : {
+        "snippetId" : {
+          "type" : "string",
+          "format" : "uuid",
+          "description" : "",
+          "in" : "path"
+        },
+        "body" : {
+          "$ref" : "#/components/schemas/UpdateSnippetRequest",
+          "description" : "Request body",
+          "mediaType" : "application/json"
+        }
+      },
+      "required" : [ "snippetId", "body" ]
+    }
+  }, {
+    "name" : "deleteSnippet",
+    "description" : "Permanently deletes a snippet. This action cannot be undone.\nUsed by MCP tool `delete_snippet`.\n",
+    "inputSchema" : {
+      "type" : "object",
+      "properties" : {
+        "snippetId" : {
+          "type" : "string",
+          "format" : "uuid",
+          "description" : "",
+          "in" : "path"
+        }
+      },
+      "required" : [ "snippetId" ]
+    }
+  } ]
+}

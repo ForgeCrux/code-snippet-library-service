@@ -1,0 +1,8 @@
+{
+  "mcpServers" : {
+    "code-snippet-library-service" : {
+      "args" : [ ],
+      "command" : "npx code-snippet-library-service"
+    }
+  }
+}

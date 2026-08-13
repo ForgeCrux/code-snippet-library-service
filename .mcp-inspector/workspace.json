@@ -1,0 +1,7 @@
+{
+  "server" : {
+    "transport" : "streamable-http",
+    "name" : "code-snippet-library-service",
+    "command" : "npx code-snippet-library-service"
+  }
+}
