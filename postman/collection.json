@@ -2,7 +2,7 @@
   "info" : {
     "name" : "Code Snippet Library Service",
     "schema" : "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
-    "_postman_id" : "b2b63cd9-0bd3-4b26-a9bf-05bd82171884"
+    "_postman_id" : "cbff9f25-8234-4b01-80b7-c97180f1c00d"
   },
   "item" : [ {
     "name" : "initialize",
