@@ -2,7 +2,7 @@
   "info" : {
     "name" : "Code Snippet Library Service",
     "schema" : "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
-    "_postman_id" : "cbff9f25-8234-4b01-80b7-c97180f1c00d"
+    "_postman_id" : "79cd9182-ca38-4d39-8eba-7feac02e35dd"
   },
   "item" : [ {
     "name" : "initialize",
@@ -16,8 +16,8 @@
         "key" : "Content-Type"
       } ],
       "body" : {
-        "mode" : "raw",
-        "raw" : "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"initialize\",\"params\":{}}"
+        "raw" : "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"initialize\",\"params\":{}}",
+        "mode" : "raw"
       }
     }
   }, {
@@ -32,8 +32,8 @@
         "key" : "Content-Type"
       } ],
       "body" : {
-        "mode" : "raw",
-        "raw" : "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"searchSnippets\",\"arguments\":{}}}"
+        "raw" : "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"searchSnippets\",\"arguments\":{}}}",
+        "mode" : "raw"
       }
     }
   }, {
@@ -48,8 +48,8 @@
         "key" : "Content-Type"
       } ],
       "body" : {
-        "mode" : "raw",
-        "raw" : "{\"jsonrpc\":\"2.0\",\"id\":3,\"method\":\"tools/call\",\"params\":{\"name\":\"createSnippet\",\"arguments\":{}}}"
+        "raw" : "{\"jsonrpc\":\"2.0\",\"id\":3,\"method\":\"tools/call\",\"params\":{\"name\":\"createSnippet\",\"arguments\":{}}}",
+        "mode" : "raw"
       }
     }
   }, {
@@ -64,8 +64,8 @@
         "key" : "Content-Type"
       } ],
       "body" : {
-        "mode" : "raw",
-        "raw" : "{\"jsonrpc\":\"2.0\",\"id\":4,\"method\":\"tools/call\",\"params\":{\"name\":\"getSnippetById\",\"arguments\":{}}}"
+        "raw" : "{\"jsonrpc\":\"2.0\",\"id\":4,\"method\":\"tools/call\",\"params\":{\"name\":\"getSnippetById\",\"arguments\":{}}}",
+        "mode" : "raw"
       }
     }
   }, {
@@ -80,8 +80,8 @@
         "key" : "Content-Type"
       } ],
       "body" : {
-        "mode" : "raw",
-        "raw" : "{\"jsonrpc\":\"2.0\",\"id\":5,\"method\":\"tools/call\",\"params\":{\"name\":\"updateSnippet\",\"arguments\":{}}}"
+        "raw" : "{\"jsonrpc\":\"2.0\",\"id\":5,\"method\":\"tools/call\",\"params\":{\"name\":\"updateSnippet\",\"arguments\":{}}}",
+        "mode" : "raw"
       }
     }
   }, {
@@ -96,8 +96,8 @@
         "key" : "Content-Type"
       } ],
       "body" : {
-        "mode" : "raw",
-        "raw" : "{\"jsonrpc\":\"2.0\",\"id\":6,\"method\":\"tools/call\",\"params\":{\"name\":\"deleteSnippet\",\"arguments\":{}}}"
+        "raw" : "{\"jsonrpc\":\"2.0\",\"id\":6,\"method\":\"tools/call\",\"params\":{\"name\":\"deleteSnippet\",\"arguments\":{}}}",
+        "mode" : "raw"
       }
     }
   } ]
